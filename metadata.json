@@ -1,0 +1,6 @@
+{
+  "name": "Study Buddy",
+  "description": "An AI study assistant for university students using Socratic dialogue, knowledge assessment, and personalized adaptive study plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
